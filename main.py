@@ -3,7 +3,7 @@
 
 import os
 
-ENTRY = "It's 3:00, I've been empty since 11, and by 3:10 I become a pen holder - the pens are already measuring me. Refill me or lose me to stationery."
+ENTRY = "It's 3:00, dry since the 11:40 stand-up, and at 3:07 the pens move in — they're already measuring me for curtains. Refill me or lose me to stationery."
 
 
 def main() -> None:
